@@ -1,0 +1,18 @@
+Job Title: Junior Data Analyst
+
+We are looking for a Junior Data Analyst to join our growing analytics team.
+
+Responsibilities:
+- Analyze large datasets to identify trends and provide actionable insights.
+- Build and maintain dashboards using Power BI or Tableau.
+- Write SQL queries to extract and transform data from relational databases.
+- Collaborate with cross-functional teams to define reporting requirements.
+- Apply basic statistical and machine learning techniques to support business decisions.
+
+Requirements:
+- Bachelor's degree in Computer Science, Statistics, or related field.
+- Proficiency in SQL and at least one BI tool (Power BI or Tableau).
+- Working knowledge of Python for data analysis (pandas, numpy).
+- Familiarity with A/B testing and basic statistical concepts.
+- Strong communication skills and ability to present findings to non-technical stakeholders.
+- Experience with cloud platforms (AWS, Azure, or GCP) is a plus.

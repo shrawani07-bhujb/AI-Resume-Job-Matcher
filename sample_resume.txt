@@ -1,0 +1,21 @@
+Priya Sharma
+Aspiring Data Analyst
+
+EDUCATION
+B.Tech, Computer Science — XYZ University (2022–2026)
+
+SKILLS
+Python, SQL, Excel, Power BI, Pandas, Basic Machine Learning
+
+PROJECTS
+- Built a sales dashboard in Power BI to visualize regional revenue trends for a mock retail dataset.
+- Created a Python script to clean and merge multiple CSV files into a single reporting table.
+- Participated in a college hackathon building a simple movie recommendation system using collaborative filtering.
+
+EXPERIENCE
+Data Analytics Intern — ABC Corp (Summer 2025)
+- Assisted the analytics team in preparing weekly sales reports using Excel and SQL.
+- Helped clean and validate customer data for a marketing campaign.
+
+CERTIFICATIONS
+- Google Data Analytics Professional Certificate
